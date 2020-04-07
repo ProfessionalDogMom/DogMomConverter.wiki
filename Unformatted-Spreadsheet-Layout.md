@@ -1,23 +1,23 @@
-### # Column A
+### Column A
 UserName - entered in converter by user; should be name of Google Calendar
-### # Column B
+### Column B
 StartDate - start date from Google Calendar
-### # Column C
+### Column C
 StartTime - formatted start time from Google Calendar
-### # Column D
+### Column D
 EndDate - end date from Google Calendar
-### # Column E 
+### Column E 
 EndTime- formatted end time from Google Calendar
-### # Column F
+### Column F
 ElapstedTime(hours) - how long the Google Calendar appointment lasts
-### # Column G
+### Column G
 InvoiceAmount - total amount added from Google Calendar
-### # Column H
+### Column H
 AdminHours? - 'X' entered by user if administrative work hours, else blank
-### # Column I
+### Column I
 OriginialInfo - unformatted Google Calendar information 
-### # Column J
+### Column J
 Location - Google Calendar location of activity
-### # Column K
+### Column K
 Summary - summary added from Google Calendar
 
